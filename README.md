@@ -36,7 +36,18 @@ For production, only `store.js` changes: back it with a database (e.g. Supabase 
 - Logo: `assets/img/logo-mark.svg` is a vector redraw from their Instagram avatar. Swap in the original file.
 - Email: not on the site. The one in their posts was too small to read.
 - Phone `+960 786 2534` is used for calls; check it is also their WhatsApp before labelling it so.
-- Copy claims to confirm: LCL / shared containers, the ten origin ports on the routes board, "24/7 online tracking", customs and door delivery scope.
+- Copy claims to confirm:
+  - The hero line "On time. Every time." (the about headline and "can't afford delays" come from their Instagram posts)
+  - "& beyond" and "cargo from other origins on request"
+  - Shared containers (LCL), and FCL + LCL from all ten ports on the routes board
+  - Collection from the supplier and packing-list checks at origin
+  - "One team" for freight, customs and delivery (vs partner brokers or truckers)
+  - Customs scope: lodging declarations, coordinating inspections, paying duties on the client's behalf
+  - Delivery area: Malé only, or also Hulhumalé, Villimalé, Thilafushi and other islands
+  - Discharge port: Malé Commercial Harbour, or the newer Thilafushi port
+  - "24/7 online tracking"
+- Demo customers in the console (Coral Build, Reef Mart, etc.) are made up. Check none match a real Maldivian business before showing the console widely.
+- `index.html` and `track.html` carry `noindex` so search engines skip the demo. Remove it at launch.
 - Photos are Unsplash (free licence), hotlinked. Replace with their own where possible.
 - Quote form shows a thank-you state only. Connect it to email/WhatsApp/CRM before launch.
 

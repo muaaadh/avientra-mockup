@@ -73,7 +73,7 @@
     return [
       { href: p + "#services", label: "Services" },
       { href: p + "#routes", label: "Routes" },
-      { href: p + "#tracking", label: "Tracking" },
+      { href: p + "#tracking", label: "Live tracking" },
       { href: p + "#process", label: "Process" },
       { href: p + "#faq", label: "FAQ" }
     ];
@@ -102,7 +102,7 @@
       '<div class="mobile-menu" id="mobile-menu" aria-hidden="true">' +
         "<div>" +
           links.map(function (l) { return '<a class="mm-link" href="' + l.href + '">' + l.label + "</a>"; }).join("") +
-          '<a class="mm-link" href="track.html">Track</a>' +
+          '<a class="mm-link" href="track.html">Track a shipment</a>' +
         "</div>" +
         '<div class="mobile-menu__foot">' +
           '<a class="btn" href="' + (onHome ? "" : "index.html") + '#contact">Get a quote ' + icon("arrow", "arrow") + "</a>" +
@@ -141,7 +141,7 @@
           "<div><h4>Services</h4><ul>" +
             '<li><a href="' + p + '#services">Sea freight</a></li>' +
             '<li><a href="' + p + '#services">Customs clearance</a></li>' +
-            '<li><a href="' + p + '#services">Delivery across Malé</a></li>' +
+            '<li><a href="' + p + '#services">Door-to-door delivery</a></li>' +
             '<li><a href="track.html">Track a shipment</a></li>' +
           "</ul></div>" +
           "<div><h4>Company</h4><ul>" +
@@ -152,7 +152,7 @@
           "</ul></div>" +
           "<div><h4>Talk to us</h4><ul>" +
             '<li><a href="' + CONTACT.phoneHref + '">' + CONTACT.phoneDisplay + "</a></li>" +
-            '<li><a href="' + CONTACT.instagram + '" target="_blank" rel="noopener">' + CONTACT.igHandle + "</a></li>" +
+            '<li><a href="' + CONTACT.instagram + '" target="_blank" rel="noopener">' + CONTACT.igHandle + '<span class="sr-only"> (opens in a new tab)</span></a></li>' +
             "<li>" + CONTACT.city + "</li>" +
           "</ul></div>" +
         "</div>" +

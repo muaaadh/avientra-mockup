@@ -73,8 +73,8 @@
     <path fill="#0B1E3F" d="M226 158h48L369 0h-48z"/>
   </g>
   <text x="280" y="547" fill="#F4F2EC" font-family="Geist, 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="40" letter-spacing="9">AVIENTRA</text>
-  <text x="134" y="290" fill="#F4F2EC" fill-opacity=".9" font-family="'Geist Mono', ui-monospace, Menlo, monospace" font-size="17" letter-spacing="2">AVTU 240117 3</text>
-  <text x="134" y="312" fill="#F4F2EC" fill-opacity=".7" font-family="'Geist Mono', ui-monospace, Menlo, monospace" font-size="14" letter-spacing="2">22G1 · MAX GR 30,480 KG</text>
+  <text x="134" y="290" fill="#F4F2EC" fill-opacity=".9" font-family="'Geist Mono', ui-monospace, Menlo, monospace" font-size="17" letter-spacing="2">AVTU 240117 0</text>
+  <text x="134" y="312" fill="#F4F2EC" fill-opacity=".7" font-family="'Geist Mono', ui-monospace, Menlo, monospace" font-size="14" letter-spacing="2">45G1 · MAX GR 32,500 KG</text>
 
   <!-- corner posts + castings -->
   <rect x="80" y="230" width="24" height="360" fill="url(#avc-metal-h)"/>

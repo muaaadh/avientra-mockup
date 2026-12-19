@@ -706,7 +706,7 @@
       '<div class="form-grid">' +
         detailInput("d-vessel", "vessel", "Vessel", s.vessel || "", 'type="text" maxlength="60" autocomplete="off" placeholder="e.g. MV Sea Lantern"') +
         detailInput("d-voyage", "voyage", "Voyage", s.voyage || "", 'type="text" maxlength="20" autocomplete="off" placeholder="e.g. 0425W"') +
-        detailInput("d-container", "container", "Container no.", s.container || "", 'type="text" maxlength="20" autocomplete="off" spellcheck="false" placeholder="e.g. AVTU 240117 3"') +
+        detailInput("d-container", "container", "Container no.", s.container || "", 'type="text" maxlength="20" autocomplete="off" spellcheck="false" placeholder="e.g. AVTU 240117 0"') +
         detailInput("d-eta", "eta", "ETA", isoToDateInput(s.eta), 'type="date"') +
       "</div>" +
       '<div class="form-actions">' +

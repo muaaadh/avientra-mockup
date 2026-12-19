@@ -4,7 +4,6 @@
    Every page loads this first, then its own page stylesheet.
    ========================================================================== */
 
-@import url("https://fonts.googleapis.com/css2?family=Anton&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap");
 
 :root {
   /* brand */
@@ -16,6 +15,7 @@
   --blue-2: #0d3ab8;
   --orange: #ff5b1f;       /* primary accent */
   --orange-2: #e8470d;     /* hover / pressed */
+  --orange-ink: #c2410c;   /* small orange text on light surfaces (4.5:1+) */
   --paper: #f3f0e8;        /* light sections */
   --paper-2: #e8e3d6;
   --white: #ffffff;
@@ -180,7 +180,7 @@ ul, ol { padding: 0; list-style: none; }
 .on-navy .input, .on-navy .select, .on-navy .textarea {
   background: rgba(244,242,236,.06); border-color: var(--line-dark-strong); color: var(--bone);
 }
-.input::placeholder, .textarea::placeholder { color: #9aa1b2; }
+.input::placeholder, .textarea::placeholder { color: #6b7385; }
 .on-dark .input::placeholder, .on-navy .input::placeholder, .on-dark .textarea::placeholder, .on-navy .textarea::placeholder { color: rgba(244,242,236,.4); }
 
 /* ---------- status pill (tracking, console) ---------- */
@@ -196,9 +196,9 @@ ul, ol { padding: 0; list-style: none; }
 .pill--departed  { background: rgba(31,86,232,.12); color: var(--blue); }
 .pill--transit   { background: rgba(255,91,31,.14); color: #b93c0b; }
 .pill--arrived   { background: rgba(31,86,232,.12); color: var(--blue); }
-.pill--customs   { background: rgba(242,165,22,.18); color: #9a6400; }
+.pill--customs   { background: rgba(242,165,22,.18); color: #7f5300; }
 .pill--delivery  { background: rgba(255,91,31,.14); color: #b93c0b; }
-.pill--delivered { background: rgba(31,157,99,.14); color: var(--ok); }
+.pill--delivered { background: rgba(31,157,99,.14); color: #157a4b; }
 .on-dark .pill, .on-navy .pill { background: rgba(244,242,236,.08); color: var(--bone); }
 .on-dark .pill--transit, .on-navy .pill--transit, .on-dark .pill--delivery, .on-navy .pill--delivery { background: rgba(255,91,31,.18); color: #ff8a5c; }
 .on-dark .pill--delivered, .on-navy .pill--delivered { background: rgba(31,157,99,.2); color: #5fd39d; }
@@ -293,16 +293,17 @@ ul, ol { padding: 0; list-style: none; }
 /* ==========================================================================
    Motion
    ========================================================================== */
-[data-reveal] { opacity: 0; transform: translateY(28px); transition: opacity .9s var(--ease), transform .9s var(--ease); transition-delay: var(--reveal-delay, 0s); }
-[data-reveal="fade"] { transform: none; }
-[data-reveal="left"] { transform: translateX(-28px); }
-[data-reveal="right"] { transform: translateX(28px); }
-[data-reveal="scale"] { transform: scale(.96); }
-[data-reveal].is-in { opacity: 1; transform: none; }
+.js [data-reveal] { opacity: 0; transform: translateY(28px); transition: opacity .9s var(--ease), transform .9s var(--ease); transition-delay: var(--reveal-delay, 0s); }
+.js [data-reveal="fade"] { transform: none; }
+.js [data-reveal="left"] { transform: translateX(-28px); }
+.js [data-reveal="right"] { transform: translateX(28px); }
+.js [data-reveal="scale"] { transform: scale(.96); }
+.js [data-reveal].is-in { opacity: 1; transform: none; }
 
 /* line-mask headline reveal: wrap each line in <span class="line"><span>…</span></span> */
 .line { display: block; overflow: hidden; padding-bottom: .04em; }
-.line > span { display: block; transform: translateY(105%); transition: transform 1.05s var(--ease); transition-delay: var(--line-delay, 0s); }
+.line > span { display: block; }
+.js .line > span { transform: translateY(105%); transition: transform 1.05s var(--ease); transition-delay: var(--line-delay, 0s); }
 .is-in .line > span, .line.is-in > span { transform: none; }
 
 @media (prefers-reduced-motion: reduce) {
@@ -321,4 +322,9 @@ ul, ol { padding: 0; list-style: none; }
 .on-dark .demo-note, .on-navy .demo-note { background: rgba(255,91,31,.14); color: #ff9a72; }
 
 /* line-mask container: no own fade, only children slide */
-[data-reveal="lines"] { opacity: 1; transform: none; }
+.js [data-reveal="lines"] { opacity: 1; transform: none; }
+
+/* small orange labels on light surfaces need the darker ink orange */
+.on-paper .eyebrow, .on-white .eyebrow, .about .eyebrow { color: var(--orange-ink); }
+/* focus ring: orange on dark, ink on light, bone on the blue showcase */
+.on-paper :focus-visible, .on-white :focus-visible, .about :focus-visible { outline-color: var(--ink); }

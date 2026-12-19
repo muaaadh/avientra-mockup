@@ -216,8 +216,8 @@
         '<span role="cell" class="board__code" data-scramble>' + esc(o.code) + "</span>" +
         '<span role="cell" class="board__muted col-country" data-scramble>' + esc(o.country) + "</span>" +
         '<span role="cell" class="col-mode" data-scramble>FCL · LCL</span>' +
-        '<span role="cell" class="board__code" data-scramble>MLE</span>' +
-        '<span role="cell" class="board__status col-status">Booking open</span>' +
+        '<span role="cell" class="board__code" data-scramble>MVMLE</span>' +
+        '<span role="cell" class="board__status col-status">On request</span>' +
       "</div>";
     }).join("");
     table.insertAdjacentHTML("beforeend", rows);

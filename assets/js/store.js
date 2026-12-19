@@ -11,7 +11,7 @@
      cargo: "Porcelain floor tiles",
      packages: "22 pallets", weight: "18,400 kg", volume: "58 CBM",
      mode: "FCL" | "LCL", equipment: "40' HC" | "20' GP" | "LCL consolidation",
-     container: "AVTU 240117 3" | "",
+     container: "AVTU 240117 0" | "",
      origin:      { city, country, port, code },   // code = UN/LOCODE
      destination: { city, country, port, code },
      deliverTo: "Hulhumalé Phase 2",
@@ -86,7 +86,7 @@
     s.push({
       id: "AVT-240117", customer: "Coral Build Pvt Ltd",
       cargo: "Porcelain floor tiles", packages: "22 pallets", weight: "18,400 kg", volume: "58 CBM",
-      mode: "FCL", equipment: "40' HC", container: "AVTU 240117 3",
+      mode: "FCL", equipment: "40' HC", container: "AVTU 240117 0",
       origin: origin("CNSHA"), destination: clone(MALE), deliverTo: "Hulhumalé Phase 2",
       vessel: "MV Sea Lantern", voyage: "0425W",
       bookedAt: iso(-16, 10, 5), etd: iso(-9, 18, 0), eta: iso(4, 8, 0),
@@ -159,7 +159,7 @@
     s.push({
       id: "AVT-240125", customer: "Atoll Steel Works",
       cargo: "Steel rebar and mesh", packages: "38 bundles", weight: "24,700 kg", volume: "33 CBM",
-      mode: "FCL", equipment: "40' GP", container: "AVTU 240125 8",
+      mode: "FCL", equipment: "40' GP", container: "AVTU 240125 1",
       origin: origin("IDJKT"), destination: clone(MALE), deliverTo: "Thilafushi",
       vessel: "MV Sunda Pearl", voyage: "015W",
       bookedAt: iso(-8, 11, 0), etd: iso(-1, 22, 0), eta: iso(11, 7, 0),
@@ -314,7 +314,7 @@
   function pad(n) { return n < 10 ? "0" + n : "" + n; }
   /** "19 Dec 2026" */
   function fmtDate(isoStr, fallback) {
-    var none = fallback == null ? "—" : fallback;
+    var none = fallback == null ? "TBC" : fallback;
     if (!isoStr) return none;
     var d = new Date(isoStr);
     if (isNaN(d)) return none;
@@ -322,7 +322,7 @@
   }
   /** "19 Dec, 14:20" */
   function fmtDateTime(isoStr, fallback) {
-    var none = fallback == null ? "—" : fallback;
+    var none = fallback == null ? "TBC" : fallback;
     if (!isoStr) return none;
     var d = new Date(isoStr);
     if (isNaN(d)) return none;
