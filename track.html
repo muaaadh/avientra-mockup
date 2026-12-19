@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Track your shipment | Avientra</title>
+  <meta name="description" content="Track your Avientra shipment into the Maldives. Enter your tracking number to see every milestone from the origin port in China, India or Indonesia to delivery in Malé.">
+  <meta name="theme-color" content="#06122a">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/track.css">
+  <script>
+    /* Hide the intro strip before first paint when a tracking link is opened, so it never flashes. */
+    if (/[?&]id=[^&]/.test(location.search)) document.documentElement.className += " t-has-query";
+  </script>
+  <script src="assets/js/store.js" defer></script>
+  <script src="assets/js/common.js" defer></script>
+  <script src="assets/js/track.js" defer></script>
+</head>
+<body>
+  <a class="t-skip" href="#track-id">Skip to tracking search</a>
+
+  <header data-site-nav data-active="track"></header>
+
+  <main id="main">
+    <!-- ===== Search hero ===== -->
+    <section class="t-hero on-dark" aria-labelledby="t-hero-title">
+      <div class="t-hero__grid gridbg" aria-hidden="true"></div>
+      <div class="t-hero__wash" aria-hidden="true"></div>
+
+      <div class="wrap t-hero__inner">
+        <div class="t-hero__top">
+          <p class="eyebrow">Live tracking</p>
+          <p class="t-hero__meta">8 milestones, booking to door</p>
+        </div>
+
+        <h1 id="t-hero-title" class="display t-hero__title" data-reveal="lines">
+          <span class="line"><span>Know where</span></span>
+          <span class="line" style="--line-delay: .08s"><span>your <span class="accent">cargo</span> is.</span></span>
+        </h1>
+
+        <div class="t-hero__row">
+          <p class="lede t-hero__lede" data-reveal="fade" style="--reveal-delay: .2s">Enter your Avientra tracking number to see every milestone, from the supplier's door in China, India or Indonesia to your door in the Maldives.</p>
+
+          <div class="t-hero__search" data-reveal style="--reveal-delay: .28s">
+            <form class="t-search" id="track-form" role="search" novalidate>
+              <label class="sr-only" for="track-id">Tracking number</label>
+              <div class="t-search__box">
+                <span class="t-search__icon" data-icon="package" aria-hidden="true"></span>
+                <input class="t-search__input" id="track-id" name="id" type="text"
+                       placeholder="AVT-240117" maxlength="24"
+                       autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false"
+                       enterkeyhint="search" aria-describedby="track-hint">
+                <button class="btn t-search__btn" type="submit">
+                  <span class="t-search__btn-icon" data-icon="search" aria-hidden="true"></span>
+                  <span>Track</span>
+                </button>
+              </div>
+              <p class="t-search__hint" id="track-hint" aria-live="polite">AVT- plus 6 digits. Spaces and lowercase are fine.</p>
+            </form>
+
+            <div class="t-demo" data-demo-row>
+              <p class="t-demo__label" id="t-demo-label">Try a demo shipment</p>
+              <ul class="t-chips" data-chips aria-labelledby="t-demo-label"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Results ===== -->
+    <section class="t-results on-paper" id="results" aria-live="polite" aria-label="Tracking results">
+      <div class="wrap t-results__wrap" data-results>
+        <div class="t-intro">
+          <div class="t-intro__head">
+            <p class="t-label">How tracking works</p>
+            <h2 class="t-intro__title" id="results-title" tabindex="-1">One number. Every milestone.</h2>
+            <p class="t-intro__text">Every booking gets an Avientra tracking number. Our team posts each milestone as it happens, so you see what we see.</p>
+          </div>
+          <ol class="t-steps">
+            <li class="t-step">
+              <div class="t-step__top">
+                <span class="t-step__icon" data-icon="package" aria-hidden="true"></span>
+                <span class="t-step__n">01</span>
+              </div>
+              <div>
+                <h3 class="t-step__title">Booked at origin</h3>
+                <p class="t-step__text">We confirm your booking and receive your cargo in China, India or Indonesia.</p>
+              </div>
+            </li>
+            <li class="t-step">
+              <div class="t-step__top">
+                <span class="t-step__icon" data-icon="ship" aria-hidden="true"></span>
+                <span class="t-step__n">02</span>
+              </div>
+              <div>
+                <h3 class="t-step__title">On the water</h3>
+                <p class="t-step__text">Departure, transshipment and arrival in Malé, posted as they happen.</p>
+              </div>
+            </li>
+            <li class="t-step">
+              <div class="t-step__top">
+                <span class="t-step__icon" data-icon="truck" aria-hidden="true"></span>
+                <span class="t-step__n">03</span>
+              </div>
+              <div>
+                <h3 class="t-step__title">Cleared and delivered</h3>
+                <p class="t-step__text">We clear Maldives Customs and deliver to your door, store or site.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+        <noscript>
+          <p class="t-noscript">Tracking needs JavaScript. Call us on <a href="tel:+9607862534">+960 786 2534</a> and we will check your shipment for you.</p>
+        </noscript>
+      </div>
+    </section>
+  </main>
+
+  <footer data-site-footer></footer>
+</body>
+</html>

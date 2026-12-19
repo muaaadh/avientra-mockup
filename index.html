@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Avientra | Your cargo partner into the Maldives</title>
+  <meta name="description" content="Avientra moves bulk containers into the Maldives from China, India, Indonesia and beyond. Freight, customs clearance and delivery, with live tracking for every shipment.">
+  <meta name="theme-color" content="#06122a">
+  <meta property="og:title" content="Avientra | Your cargo partner into the Maldives">
+  <meta property="og:description" content="Freight, customs and delivery into the Maldives, with live tracking for every shipment.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+</head>
+<body class="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header data-site-nav data-active="home"></header>
+
+  <main id="main">
+    <!-- ================================================================
+         LIFT SCENE: hero -> about, container hangs from the crane
+         ================================================================ -->
+    <section class="lift" id="top" aria-label="Introduction">
+      <div class="lift__sticky">
+        <div class="lift__bg" aria-hidden="true">
+          <div class="lift__grid lift__grid--dark"></div>
+          <div class="lift__grid lift__grid--light"></div>
+        </div>
+
+        <!-- hero copy (solid layer, sits behind the container) -->
+        <div class="hero" data-layer="hero">
+          <h1 class="hero__title display" data-reveal="lines">
+            <span class="sr-only">On time, every time. Avientra, your cargo partner into the Maldives.</span>
+            <span class="line hero__row hero__row--a" aria-hidden="true"><span>On time.</span></span>
+            <span class="line hero__row hero__row--b" aria-hidden="true"><span style="--line-delay:.12s">Every time.</span></span>
+          </h1>
+        </div>
+
+        <!-- the crane: cable + hook + container -->
+        <div class="crane" aria-hidden="true">
+          <div class="crane__rig">
+            <div class="crane__drop">
+              <div class="crane__cable"></div>
+              <div class="crane__swing">
+                <div class="crane__idle">
+                  <img class="crane__box" src="assets/img/container.svg" alt="" width="1000" height="640" fetchpriority="high">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- outline copy of the headline, drawn over the container -->
+        <div class="hero hero--ghost" data-layer="hero" aria-hidden="true">
+          <div class="hero__title display" data-reveal="lines">
+            <span class="line hero__row hero__row--a"><span>On time.</span></span>
+            <span class="line hero__row hero__row--b"><span style="--line-delay:.12s">Every time.</span></span>
+          </div>
+        </div>
+
+        <div class="hero__foot" data-layer="hero">
+          <div class="wrap hero__foot-inner">
+            <div class="hero__intro" data-reveal style="--reveal-delay:.35s">
+              <p class="eyebrow">Freight · Customs · Delivery</p>
+              <p class="hero__lede">Your cargo partner into the Maldives. Bulk containers from China, India, Indonesia and beyond, handled by one team from the supplier's door to yours.</p>
+            </div>
+            <form class="quicktrack" action="track.html" method="get" novalidate data-reveal style="--reveal-delay:.45s">
+              <label class="quicktrack__label" for="qt-id">Track a shipment</label>
+              <div class="quicktrack__row">
+                <input class="quicktrack__input" id="qt-id" name="id" type="text" inputmode="text" autocomplete="off" spellcheck="false" placeholder="AVT-240117" aria-describedby="qt-hint">
+                <button class="quicktrack__btn" type="submit" aria-label="Track shipment"><span data-icon="arrow"></span></button>
+              </div>
+              <p class="quicktrack__hint" id="qt-hint" aria-live="polite">Try the demo number <button type="button" class="quicktrack__demo" data-demo-id="AVT-240117">AVT-240117</button></p>
+            </form>
+          </div>
+        </div>
+
+        <!-- about layer (fades in as the container swings aside) -->
+        <div class="about" id="about" data-layer="about">
+          <div class="wrap about__inner">
+            <p class="eyebrow">About Avientra</p>
+            <h2 class="display about__title">We're now moving<br>your business.</h2>
+            <p class="lede about__lede">Avientra brings cargo into the Maldives for businesses that can't afford to wait. We book the sailing, clear the paperwork and deliver to your door, and you can see where your container is at every step.</p>
+            <ul class="about__facts">
+              <li><b class="display">03</b><span>Origin markets: <br>China, India, Indonesia</span></li>
+              <li><b class="display">01</b><span>Team for freight, <br>customs and delivery</span></li>
+              <li><b class="display">24/7</b><span>Online tracking for <br>every shipment</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         MARQUEE
+         ================================================================ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__set">
+          <span>Freight</span><i></i><span>Customs</span><i></i><span>Delivery</span><i></i><span>China</span><i></i><span>India</span><i></i><span>Indonesia</span><i></i><span>Maldives</span><i></i>
+        </div>
+        <div class="marquee__set">
+          <span>Freight</span><i></i><span>Customs</span><i></i><span>Delivery</span><i></i><span>China</span><i></i><span>India</span><i></i><span>Indonesia</span><i></i><span>Maldives</span><i></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================================================================
+         SERVICES
+         ================================================================ -->
+    <section class="section services on-dark" id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-reveal>What we do</p>
+            <h2 class="display h2" data-reveal="lines">
+              <span class="line"><span>Freight. Customs.</span></span>
+              <span class="line"><span style="--line-delay:.1s"><span class="accent">Delivery.</span></span></span>
+            </h2>
+          </div>
+          <p class="lede muted" data-reveal style="--reveal-delay:.15s">One team takes your cargo from the supplier's door to yours. No juggling forwarders, brokers and truckers, and no chasing anyone for updates.</p>
+        </div>
+
+        <ol class="svc-cards">
+          <li class="svc" data-reveal style="--reveal-delay:0s; --tilt:-2.2deg">
+            <img class="svc__img" src="https://images.unsplash.com/photo-1699588999949-e25959a59550?auto=format&fit=crop&w=900&q=75" alt="Container ship sailing across open blue water" loading="lazy" width="900" height="1200">
+            <div class="svc__body">
+              <span class="svc__num mono">01 / 04</span>
+              <h3 class="display svc__title">Sea freight</h3>
+              <p>Full containers and shared space from China, India and Indonesia, booked on the right sailing for your deadline.</p>
+              <span class="svc__chip mono">FCL · LCL</span>
+            </div>
+          </li>
+          <li class="svc" data-reveal style="--reveal-delay:.08s; --tilt:1.6deg">
+            <img class="svc__img" src="https://images.unsplash.com/photo-1741173337736-0c6cd956a9b3?auto=format&fit=crop&w=900&q=75" alt="Port crane lifting a shipping container" loading="lazy" width="900" height="1200">
+            <div class="svc__body">
+              <span class="svc__num mono">02 / 04</span>
+              <h3 class="display svc__title">Customs clearance</h3>
+              <p>We prepare the documents, lodge your declaration with Maldives Customs and settle duties, so nothing sits at the harbour.</p>
+              <span class="svc__chip mono">Declarations · Duty</span>
+            </div>
+          </li>
+          <li class="svc" data-reveal style="--reveal-delay:.16s; --tilt:-1.2deg">
+            <img class="svc__img" src="https://images.unsplash.com/photo-1567783962221-f650a3e3ba65?auto=format&fit=crop&w=900&q=75" alt="Aerial view of Malé city and its harbour" loading="lazy" width="900" height="1200">
+            <div class="svc__body">
+              <span class="svc__num mono">03 / 04</span>
+              <h3 class="display svc__title">Delivery</h3>
+              <p>From the harbour to your site, store or warehouse. We arrange the trucking and onward transfers, and you sign for it at the door.</p>
+              <span class="svc__chip mono">Door to door</span>
+            </div>
+          </li>
+          <li class="svc svc--link" data-reveal style="--reveal-delay:.24s; --tilt:2deg">
+            <img class="svc__img" src="https://images.unsplash.com/photo-1613690399151-65ea69478674?auto=format&fit=crop&w=900&q=75" alt="Top-down aerial view of a loaded container ship" loading="lazy" width="900" height="1200">
+            <div class="svc__body">
+              <span class="svc__num mono">04 / 04</span>
+              <h3 class="display svc__title"><a href="track.html" class="svc__stretch">Live tracking</a></h3>
+              <p>Every shipment gets an Avientra tracking number. Check each milestone online, any time, without calling anyone.</p>
+              <span class="svc__chip mono">AVT-240117 <span data-icon="arrowUpRight"></span></span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         STATEMENT (words fill as you scroll)
+         ================================================================ -->
+    <section class="section statement on-paper" aria-label="Why Avientra">
+      <div class="wrap">
+        <h2 class="eyebrow" data-reveal>Why Avientra</h2>
+        <p class="statement__text" data-fill>Fast, reliable logistics for businesses that can't afford delays. One partner from the factory floor in China, India or Indonesia to your door in the Maldives.</p>
+        <ul class="pillars">
+          <li data-reveal>
+            <span class="pillars__icon" data-icon="message"></span>
+            <h3>One point of contact</h3>
+            <p class="muted">The same team handles the booking, the paperwork and the last mile. One number to call.</p>
+          </li>
+          <li data-reveal style="--reveal-delay:.08s">
+            <span class="pillars__icon" data-icon="doc"></span>
+            <h3>Paperwork done right</h3>
+            <p class="muted">Invoices, packing lists, bills of lading and customs declarations, prepared and checked before the ship arrives.</p>
+          </li>
+          <li data-reveal style="--reveal-delay:.16s">
+            <span class="pillars__icon" data-icon="pin"></span>
+            <h3>Visible end to end</h3>
+            <p class="muted">A tracking number from day one, with an update at every hand-off. No guessing, no calls.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         ROUTES (departures board)
+         ================================================================ -->
+    <section class="section routes on-dark" id="routes">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-reveal>Routes</p>
+            <h2 class="display h2" data-reveal="lines">
+              <span class="line"><span>China. India.</span></span>
+              <span class="line"><span style="--line-delay:.08s">Indonesia.</span></span>
+              <span class="line"><span style="--line-delay:.16s"><span class="accent">&amp; beyond.</span></span></span>
+            </h2>
+          </div>
+          <div class="routes__aside" data-reveal style="--reveal-delay:.15s">
+            <p class="lede muted">We work the lanes that feed the Maldives, from the big Chinese hubs to India's southern ports and Indonesia's main terminals, all landing at Malé.</p>
+            <dl class="routes__stats">
+              <div><dt class="mono">Origin countries</dt><dd class="display">3</dd></div>
+              <div><dt class="mono">Gateway ports</dt><dd class="display">10</dd></div>
+              <div><dt class="mono">Destination</dt><dd class="display">MLE</dd></div>
+            </dl>
+          </div>
+        </div>
+
+        <div class="board" data-reveal="fade" data-board>
+          <div class="board__head">
+            <span class="board__title mono"><span data-icon="ship"></span> Inbound to Malé · MVMLE</span>
+            <span class="board__clock mono" data-clock>--:-- MVT</span>
+          </div>
+          <div class="board__table" role="table" aria-label="Origin ports served">
+            <div class="board__row board__row--head" role="row">
+              <span role="columnheader">Origin</span>
+              <span role="columnheader">Port</span>
+              <span role="columnheader" class="col-country">Country</span>
+              <span role="columnheader" class="col-mode">Load</span>
+              <span role="columnheader">To</span>
+              <span role="columnheader" class="col-status">Status</span>
+            </div>
+            <!-- rows rendered by home.js from AvientraStore.ORIGINS -->
+          </div>
+          <p class="board__foot mono">Sailings and routing confirmed at booking. Cargo from other origins on request.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         TRACKING SHOWCASE
+         ================================================================ -->
+    <section class="section showcase" id="tracking">
+      <div class="wrap showcase__inner">
+        <div class="showcase__copy">
+          <p class="eyebrow eyebrow--light" data-reveal>Custom tracking</p>
+          <h2 class="display h2" data-reveal="lines">
+            <span class="line"><span>Know where</span></span>
+            <span class="line"><span style="--line-delay:.08s">your <span class="accent">cargo</span> is.</span></span>
+          </h2>
+          <p class="lede" data-reveal style="--reveal-delay:.1s">Every Avientra shipment gets its own tracking number. Our ops desk posts each milestone as it happens, and your tracking page updates the moment they do.</p>
+          <ul class="checks" data-reveal style="--reveal-delay:.18s">
+            <li><span data-icon="check"></span>Milestones from booking to doorstep</li>
+            <li><span data-icon="check"></span>Vessel, container number and ETA in one place</li>
+            <li><span data-icon="check"></span>A link you can share with your team or supplier</li>
+            <li><span data-icon="check"></span>Updated by people who know your cargo</li>
+          </ul>
+          <div class="showcase__ctas" data-reveal style="--reveal-delay:.24s">
+            <a class="btn btn--light" href="track.html">Track a shipment <span data-icon="arrow" data-icon-class="arrow"></span></a>
+            <a class="btn btn--ghost is-dark" href="console.html">See the staff console</a>
+          </div>
+        </div>
+
+        <div class="showcase__demo" data-reveal="right">
+          <div class="showcase__photo">
+            <img src="https://images.unsplash.com/photo-1585713181935-d5f622cc2415?auto=format&fit=crop&w=1100&q=75" alt="Aerial view of a container ship cutting through the sea" loading="lazy" width="1100" height="1300">
+          </div>
+          <div class="tcard">
+            <div class="tcard__tabs" role="tablist" aria-label="Demo shipments" data-tabs></div>
+            <div class="tcard__body" data-tcard></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         PROCESS (sticky stacked cards)
+         ================================================================ -->
+    <section class="section process on-paper" id="process">
+      <div class="wrap process__inner">
+        <div class="process__head">
+          <p class="eyebrow" data-reveal>How it works</p>
+          <h2 class="display h2" data-reveal="lines">
+            <span class="line"><span>Four steps.</span></span>
+            <span class="line"><span style="--line-delay:.08s">One partner.</span></span>
+          </h2>
+          <p class="lede muted" data-reveal style="--reveal-delay:.12s">You tell us what's coming and where it needs to go. We take it from there and keep you posted the whole way.</p>
+          <a class="btn btn--dark" href="#contact" data-reveal style="--reveal-delay:.2s">Start with a quote <span data-icon="arrow" data-icon-class="arrow"></span></a>
+        </div>
+
+        <ol class="steps">
+          <li class="step" style="--i:0; --tilt:-1.6deg">
+            <div class="step__top"><span class="mono step__tag">Step 01 / 04</span><span class="step__icon" data-icon="message"></span></div>
+            <span class="step__num display" aria-hidden="true">01</span>
+            <h3 class="display step__title">Tell us what you're shipping</h3>
+            <p>Send the supplier details, a cargo list and your delivery address. We come back with a clear quote and the best sailing.</p>
+          </li>
+          <li class="step" style="--i:1; --tilt:1.2deg">
+            <div class="step__top"><span class="mono step__tag">Step 02 / 04</span><span class="step__icon" data-icon="package"></span></div>
+            <span class="step__num display" aria-hidden="true">02</span>
+            <h3 class="display step__title">We book and collect at origin</h3>
+            <p>Space on the right vessel, pickup from your supplier, and a check against the packing list before anything is loaded.</p>
+          </li>
+          <li class="step" style="--i:2; --tilt:-0.8deg">
+            <div class="step__top"><span class="mono step__tag">Step 03 / 04</span><span class="step__icon" data-icon="shield"></span></div>
+            <span class="step__num display" aria-hidden="true">03</span>
+            <h3 class="display step__title">We clear customs in Malé</h3>
+            <p>Documents are ready before the ship berths and lodged on arrival, so your cargo moves straight off the harbour.</p>
+          </li>
+          <li class="step" style="--i:3; --tilt:1.8deg">
+            <div class="step__top"><span class="mono step__tag">Step 04 / 04</span><span class="step__icon" data-icon="truck"></span></div>
+            <span class="step__num display" aria-hidden="true">04</span>
+            <h3 class="display step__title">Delivered to your door</h3>
+            <p>Trucked to your site or store and signed for. Your tracking page shows every step, start to finish.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         FAQ
+         ================================================================ -->
+    <section class="section faq on-white" id="faq">
+      <div class="wrap faq__inner">
+        <div class="faq__head">
+          <p class="eyebrow" data-reveal>FAQ</p>
+          <h2 class="display h2" data-reveal="lines">
+            <span class="line"><span>Questions,</span></span>
+            <span class="line"><span style="--line-delay:.08s">answered.</span></span>
+          </h2>
+          <p class="muted" data-reveal style="--reveal-delay:.12s">Something else on your mind? Call <a class="link" href="tel:+9607862534">+960 786 2534</a> or message us on <a class="link" href="https://www.instagram.com/avientra_maldives/" target="_blank" rel="noopener">Instagram</a>.</p>
+        </div>
+        <div class="faq__list">
+          <details class="qa" data-reveal>
+            <summary>Which countries do you ship from?<span class="qa__icon" aria-hidden="true"></span></summary>
+            <div class="qa__a"><p>Our main lanes run from China, India and Indonesia into Malé. If your supplier is somewhere else, ask us. We arrange cargo from other origins too.</p></div>
+          </details>
+          <details class="qa" data-reveal style="--reveal-delay:.04s">
+            <summary>Do I need to fill a whole container?<span class="qa__icon" aria-hidden="true"></span></summary>
+            <div class="qa__a"><p>No. If you don't need a full container (FCL), we consolidate your cargo with other shipments (LCL), so you only pay for the space you use.</p></div>
+          </details>
+          <details class="qa" data-reveal style="--reveal-delay:.08s">
+            <summary>Do you handle customs in the Maldives?<span class="qa__icon" aria-hidden="true"></span></summary>
+            <div class="qa__a"><p>Yes. We prepare and lodge the declaration with Maldives Customs, coordinate any inspection and settle duties for you, then release the cargo for delivery.</p></div>
+          </details>
+          <details class="qa" data-reveal style="--reveal-delay:.12s">
+            <summary>How does tracking work?<span class="qa__icon" aria-hidden="true"></span></summary>
+            <div class="qa__a"><p>When you book, you get a tracking number like AVT-240117. Enter it on our <a class="link" href="track.html">tracking page</a> to see each milestone, the vessel, the container number and your ETA. Our team updates it at every hand-off.</p></div>
+          </details>
+          <details class="qa" data-reveal style="--reveal-delay:.16s">
+            <summary>How long does shipping take?<span class="qa__icon" aria-hidden="true"></span></summary>
+            <div class="qa__a"><p>It depends on the origin port, the sailing and your cargo. You get an estimated arrival date when you book, and we keep it current on your tracking page.</p></div>
+          </details>
+          <details class="qa" data-reveal style="--reveal-delay:.2s">
+            <summary>How do I get a quote?<span class="qa__icon" aria-hidden="true"></span></summary>
+            <div class="qa__a"><p>Tell us where your supplier is, what you're shipping (a rough volume or weight is fine) and where it needs to go. Use the form below, call us, or send a DM.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         CONTACT
+         ================================================================ -->
+    <section class="section contact on-dark" id="contact">
+      <div class="wrap contact__inner">
+        <div class="contact__copy">
+          <p class="eyebrow" data-reveal>Get a quote</p>
+          <h2 class="display contact__title" data-reveal="lines">
+            <span class="line"><span>Talk</span></span>
+            <span class="line"><span style="--line-delay:.08s">to us<span class="contact__arrow" data-icon="arrow"></span></span></span>
+          </h2>
+          <p class="lede muted" data-reveal style="--reveal-delay:.12s">Send the basics and we'll come back with a quote. Or skip the form and call.</p>
+          <ul class="contact__list" data-reveal style="--reveal-delay:.18s">
+            <li><span data-icon="phone"></span><a href="tel:+9607862534">+960 786 2534</a></li>
+            <li><span data-icon="instagram"></span><a href="https://www.instagram.com/avientra_maldives/" target="_blank" rel="noopener">@avientra_maldives</a></li>
+            <li><span data-icon="pin"></span><span>Malé, Maldives</span></li>
+          </ul>
+        </div>
+
+        <div class="quote" data-reveal="right">
+          <form class="quote__form" novalidate data-quote>
+            <div class="quote__grid">
+              <div class="field">
+                <label class="label" for="q-name">Your name</label>
+                <input class="input" id="q-name" name="name" type="text" autocomplete="name" required>
+                <em class="field__err" id="err-name" hidden>Tell us who to reply to.</em>
+              </div>
+              <label class="field">
+                <span>Company</span>
+                <input class="input" name="company" type="text" autocomplete="organization">
+              </label>
+              <div class="field">
+                <label class="label" for="q-phone">Phone or WhatsApp</label>
+                <input class="input" id="q-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+                <em class="field__err" id="err-phone" hidden>We need a number to call you back.</em>
+              </div>
+              <label class="field">
+                <span>Shipping from</span>
+                <select class="select" name="origin">
+                  <option>China</option>
+                  <option>India</option>
+                  <option>Indonesia</option>
+                  <option>Somewhere else</option>
+                </select>
+              </label>
+              <fieldset class="field quote__load">
+                <legend class="label">Load</legend>
+                <div class="seg">
+                  <label><input type="radio" name="load" value="Full container" checked><span>Full container</span></label>
+                  <label><input type="radio" name="load" value="Shared container"><span>Shared container</span></label>
+                  <label><input type="radio" name="load" value="Not sure"><span>Not sure</span></label>
+                </div>
+              </fieldset>
+              <label class="field quote__full">
+                <span>What are you shipping?</span>
+                <textarea class="textarea" name="message" rows="4" placeholder="Cargo type, rough volume or weight, delivery address"></textarea>
+              </label>
+            </div>
+            <div class="quote__foot">
+              <button class="btn" type="submit">Request a quote <span data-icon="arrow" data-icon-class="arrow"></span></button>
+              <p class="muted quote__alt">Prefer to talk? Call <a class="link" href="tel:+9607862534">+960 786 2534</a></p>
+            </div>
+          </form>
+          <div class="quote__done" hidden tabindex="-1" data-quote-done>
+            <span class="quote__done-icon" data-icon="check"></span>
+            <h3 class="display">Thanks<span data-quote-name></span>.</h3>
+            <p class="muted">We've got your request and will get back to you shortly with a quote.</p>
+            <button class="btn btn--ghost is-dark" type="button" data-quote-reset>Send another request</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer data-site-footer></footer>
+
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/home.js"></script>
+</body>
+</html>

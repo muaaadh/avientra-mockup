@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Console | Avientra</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#06122a">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/console.css">
+  <script src="assets/js/store.js" defer></script>
+  <script src="assets/js/common.js" defer></script>
+  <script src="assets/js/console.js" defer></script>
+</head>
+<body class="console-page">
+  <a class="skip-link" href="#shipments">Skip to shipments</a>
+
+  <div class="app" data-app>
+    <!-- Sidebar (desktop) / top bar (under 900px) -->
+    <aside class="side" data-side>
+      <div class="side__bar">
+        <a class="side__brand" href="console.html" aria-label="Avientra console">
+          <span class="side__mark" data-mark></span>
+          <span class="side__word">AVIENTRA</span>
+          <span class="side__tag">Console</span>
+        </a>
+        <button class="side__menu" type="button" data-menu aria-expanded="false" aria-controls="side-panel" aria-label="Open menu"><span></span></button>
+      </div>
+
+      <div class="side__panel" id="side-panel">
+        <nav class="side__nav" aria-label="Console">
+          <a class="side__link is-active" href="#main" aria-current="page">
+            <span class="side__icon" data-icon="list"></span>
+            <span class="side__text">Shipments</span>
+            <span class="side__count" data-nav-count></span>
+          </a>
+          <button class="side__link" type="button" data-action="new">
+            <span class="side__icon" data-icon="plus"></span>
+            <span class="side__text">New shipment</span>
+          </button>
+          <span class="side__rule" aria-hidden="true"></span>
+          <a class="side__link" href="track.html" target="_blank" rel="noopener">
+            <span class="side__icon" data-icon="search"></span>
+            <span class="side__text">Tracking page</span>
+            <span class="side__ext" data-icon="external"></span>
+            <span class="sr-only">(opens in a new tab)</span>
+          </a>
+          <a class="side__link" href="index.html">
+            <span class="side__icon" data-icon="globe"></span>
+            <span class="side__text">Back to website</span>
+          </a>
+        </nav>
+
+        <div class="side__foot">
+          <div class="user-chip">
+            <span class="user-chip__avatar" aria-hidden="true">OD</span>
+            <span class="user-chip__text">
+              <strong>Ops desk</strong>
+              <span>Demo account</span>
+            </span>
+          </div>
+          <button class="side__reset" type="button" data-action="reset">
+            <span class="side__icon" data-icon="refresh"></span>
+            <span data-confirm-label>Reset demo data</span>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main" id="main" tabindex="-1">
+      <div class="main__inner">
+        <p class="demo-note"><span class="demo-note__icon" data-icon="shield"></span>Demo mode. Shipments are saved in this browser only. The live version runs on a secure database with staff logins.</p>
+
+        <noscript><p class="noscript">The console needs JavaScript to load shipments.</p></noscript>
+
+        <header class="page-head">
+          <div class="page-head__text">
+            <h1 class="display page-head__title" tabindex="-1" data-page-title>Shipments</h1>
+            <p class="page-head__meta" data-head-meta>Loading shipments</p>
+          </div>
+          <button class="btn btn--sm page-head__cta" type="button" data-action="new">
+            <span class="btn__icon" data-icon="plus"></span>New shipment
+          </button>
+        </header>
+
+        <section class="stats" aria-label="Shipments by status. Select a tile to filter the list.">
+          <button class="stat" type="button" data-filter="group:water" aria-pressed="false">
+            <span class="stat__top"><span class="stat__label">On the water</span><span class="stat__icon" data-icon="ship"></span></span>
+            <span class="stat__num" data-num>00</span>
+            <span class="stat__bar" aria-hidden="true"><span data-bar></span></span>
+            <span class="stat__foot"><span>Departed, in transit</span><span class="stat__share" data-share></span></span>
+          </button>
+          <button class="stat" type="button" data-filter="group:male" aria-pressed="false">
+            <span class="stat__top"><span class="stat__label">At Malé</span><span class="stat__icon" data-icon="anchor"></span></span>
+            <span class="stat__num" data-num>00</span>
+            <span class="stat__bar" aria-hidden="true"><span data-bar></span></span>
+            <span class="stat__foot"><span>Arrived, in customs</span><span class="stat__share" data-share></span></span>
+          </button>
+          <button class="stat" type="button" data-filter="delivery" aria-pressed="false">
+            <span class="stat__top"><span class="stat__label">Out for delivery</span><span class="stat__icon" data-icon="truck"></span></span>
+            <span class="stat__num" data-num>00</span>
+            <span class="stat__bar" aria-hidden="true"><span data-bar></span></span>
+            <span class="stat__foot"><span>Last mile</span><span class="stat__share" data-share></span></span>
+          </button>
+          <button class="stat" type="button" data-filter="delivered" aria-pressed="false">
+            <span class="stat__top"><span class="stat__label">Delivered</span><span class="stat__icon" data-icon="check"></span></span>
+            <span class="stat__num" data-num>00</span>
+            <span class="stat__bar" aria-hidden="true"><span data-bar></span></span>
+            <span class="stat__foot"><span>Completed</span><span class="stat__share" data-share></span></span>
+          </button>
+        </section>
+
+        <section class="list" id="shipments" aria-labelledby="list-title" tabindex="-1">
+          <h2 class="sr-only" id="list-title">Shipment list</h2>
+
+          <div class="toolbar">
+            <label class="search">
+              <span class="sr-only">Search shipments</span>
+              <span class="search__icon" data-icon="search"></span>
+              <input class="input search__input" type="search" data-search placeholder="Search ID, customer, cargo, origin or container" autocomplete="off" spellcheck="false">
+              <kbd class="search__kbd" aria-hidden="true">/</kbd>
+            </label>
+            <label class="filter">
+              <span class="sr-only">Filter by status</span>
+              <select class="select" data-status-filter></select>
+            </label>
+            <p class="toolbar__count" data-result-count aria-live="polite"></p>
+          </div>
+
+          <div class="table-card">
+            <table class="ship-table">
+              <caption class="sr-only">Shipments, most recently updated first. Select a tracking number to open it.</caption>
+              <thead>
+                <tr>
+                  <th scope="col" class="c-id">Tracking no.</th>
+                  <th scope="col" class="c-customer">Customer</th>
+                  <th scope="col" class="c-route">Route</th>
+                  <th scope="col" class="c-mode">Mode</th>
+                  <th scope="col" class="c-status">Status</th>
+                  <th scope="col" class="c-eta">ETA</th>
+                  <th scope="col" class="c-updated">Updated</th>
+                </tr>
+              </thead>
+              <tbody data-rows></tbody>
+            </table>
+            <div class="empty" data-empty hidden></div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <!-- Shared drawer: shipment detail or new shipment form -->
+  <div class="drawer" data-drawer hidden>
+    <div class="drawer__backdrop" data-close></div>
+    <div class="drawer__panel" role="dialog" aria-modal="true" aria-labelledby="drawer-title" tabindex="-1" data-drawer-panel>
+      <div class="drawer__content" data-drawer-content></div>
+    </div>
+  </div>
+</body>
+</html>
